@@ -42,7 +42,7 @@ export function Navbar({ lang, onToggleLang }: NavbarProps) {
         {/* Monogram Logo */}
         <a href="#home" className="group flex items-center gap-3">
           <div
-            className={`flex h-10 w-10 items-center justify-center rounded-full border font-serif text-base font-bold transition ${
+            className={`flex h-12 w-12 items-center justify-center rounded-full border font-serif text-base font-bold transition ${
               scrolled
                 ? 'border-[#C8A152] bg-[#065F46] text-[#FAF5EE]'
                 : 'border-[#E2C278]/80 bg-[#043D2D]/70 text-[#FAF5EE] backdrop-blur-sm'

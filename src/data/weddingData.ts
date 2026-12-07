@@ -74,8 +74,8 @@ export const WEDDING_INFO = {
   flightNumber: 'CV-1926',
   cabinClass: 'LOVE CLASS',
   families: {
-    en: 'The Nwenjoh and Mbunwe Families',
-    fr: 'Les Familles Nwenjoh et Mbunwe',
+    en: 'The Mbunwe and Nwenjoh Families',
+    fr: 'Les Familles Mbunwe et Nwenjoh',
   },
   // Saturday, 19 December 2026 at 2:30 PM WAT (Cameroon, UTC+1)
   weddingDateISO: '2026-12-19T14:30:00+01:00',
