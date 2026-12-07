@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Official Wedding Palette: Emerald Green, Beige & Blush Pink + Champagne Gold */
+  --color-emerald-deep: #043D2D;
+  --color-emerald-royal: #065F46;
+  --color-emerald-bright: #0D7A5F;
+  --color-emerald-soft: #E6F2EE;
+
+  --color-beige-alabaster: #FAF5EE;
+  --color-beige-warm: #F3E7D7;
+  --color-beige-sand: #E6D2B8;
+  --color-beige-toasted: #C9B193;
+
+  --color-blush-whisper: #FDF2F4;
+  --color-blush-soft: #FADAE0;
+  --color-blush-petal: #F4B8C1;
+  --color-blush-rose: #DF8E9D;
+
+  --color-gold-champagne: #C8A152;
+  --color-gold-bright: #E2C278;
+
+  --color-ink-primary: #18241E;
+  --color-ink-muted: #4D5E55;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-beige-alabaster);
+    color: var(--color-ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Luxury paper grain texture */
+.paper-grain {
+  background-image: radial-gradient(rgba(6, 95, 70, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Subtle gold shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #b68e3e 20%,
+    #f1dca3 45%,
+    #c8a152 65%,
+    #b68e3e 85%
+  );
+  background-size: 220% 100%;
+  animation: shimmer 6s linear infinite;
+}
+
+/* Boarding pass perforation cutouts */
+.ticket-notch-top::before,
+.ticket-notch-bottom::after {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background-color: var(--color-beige-alabaster);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3e7d7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #065f46;
+  border-radius: 9999px;
+  border: 2px solid #f3e7d7;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #043d2d;
+}
+
