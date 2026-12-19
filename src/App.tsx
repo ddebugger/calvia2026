@@ -8,7 +8,6 @@ import { ScheduleVenueSection } from './components/ScheduleVenueSection';
 import { DressCodeSection } from './components/DressCodeSection';
 import { GallerySection } from './components/GallerySection';
 import { WeddingCrewSection } from './components/WeddingCrewSection';
-import { RsvpSection } from './components/RsvpSection';
 import { GiftsSection } from './components/GiftsSection';
 import { GuestbookSection } from './components/GuestbookSection';
 import { FaqContactSection } from './components/FaqContactSection';
@@ -24,7 +23,7 @@ function getInitialGuestFromUrl(): string {
 
 export default function App() {
   const [lang, setLang] = useState<Lang>('en');
-  const [guestName, setGuestName] = useState<string>(getInitialGuestFromUrl);
+  const [guestName] = useState<string>(getInitialGuestFromUrl);
   const [gateOpen, setGateOpen] = useState<boolean>(() => {
     try {
       return sessionStorage.getItem('calvia2026_boarded') !== 'true';
@@ -72,11 +71,6 @@ export default function App() {
         <DressCodeSection lang={lang} />
         <GallerySection lang={lang} />
         <WeddingCrewSection lang={lang} />
-        <RsvpSection
-          initialGuestName={guestName}
-          lang={lang}
-          onSyncGuestName={setGuestName}
-        />
         <GiftsSection lang={lang} />
         <GuestbookSection lang={lang} />
         <FaqContactSection lang={lang} />

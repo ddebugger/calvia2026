@@ -114,14 +114,6 @@ export function Navbar({ lang, onToggleLang }: NavbarProps) {
             <span>{lang === 'en' ? 'FR' : 'EN'}</span>
           </button>
 
-          {/* RSVP Pill */}
-          <a
-            href="#rsvp"
-            className="hidden rounded-full bg-[#065F46] px-5 py-2.5 text-xs font-semibold tracking-widest text-[#FAF5EE] uppercase shadow-md shadow-[#065F46]/25 transition hover:bg-[#043D2D] sm:inline-flex"
-          >
-            RSVP
-          </a>
-
           {/* Mobile Hamburger */}
           <button
             type="button"
@@ -158,13 +150,6 @@ export function Navbar({ lang, onToggleLang }: NavbarProps) {
                   {item.label[lang]}
                 </a>
               ))}
-              <a
-                href="#rsvp"
-                onClick={() => setMobileOpen(false)}
-                className="mt-3 rounded-full bg-[#065F46] px-5 py-3 text-center text-xs font-bold tracking-widest text-[#FAF5EE] uppercase"
-              >
-                {lang === 'en' ? 'Confirm Attendance (RSVP)' : 'Confirmer Votre Présence'}
-              </a>
             </div>
           </motion.div>
         )}

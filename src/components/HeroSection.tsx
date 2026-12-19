@@ -224,11 +224,11 @@ export function HeroSection({ lang }: HeroSectionProps) {
           className="mt-9 flex flex-wrap items-center justify-center gap-3.5"
         >
           <a
-            href="#rsvp"
+            href="#wishes"
             className="inline-flex items-center gap-2 rounded-full bg-[#F4B8C1] px-7 py-3.5 text-xs font-bold tracking-widest text-[#043D2D] uppercase shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#FAF5EE]"
           >
             <Heart className="h-4 w-4 fill-[#065F46] text-[#065F46]" />
-            {lang === 'en' ? 'Confirm Attendance (RSVP)' : 'Confirmer Votre Présence'}
+            {lang === 'en' ? 'Leave a Wish' : 'Laisser un Vœu'}
           </a>
 
           {/* <a
