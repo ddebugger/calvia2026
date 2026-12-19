@@ -1,5 +1,13 @@
 export type Lang = 'en' | 'fr';
 
+export interface ProgramItem {
+  number: number;
+  time: string;
+  title: { en: string; fr: string };
+  officiant?: string;
+  highlight?: boolean;
+}
+
 export interface TimelineEvent {
   id: string;
   time: string;
@@ -154,8 +162,7 @@ export const WEDDING_INFO = {
   ],
 };
 
-// TODO: Replace placeholder images in public/images/ with actual couple photography
-export const HERO_IMAGE = '/images/hero-couple.jpg';
+export const HERO_IMAGE = '/images/IMG_4703.JPG.jpeg';
 export const VENUE_IMAGE = '/images/venue-chateau.jpg';
 
 // TODO: Update the milestones below once you receive Carlton & Sylvia's real love story details
@@ -170,7 +177,7 @@ export const STORY_MILESTONES: StoryMilestone[] = [
       en: 'Every unforgettable journey begins with a single spark. From the very first warm greeting and effortless laughter, Carlton and Sylvia knew they had found a rare sense of home in each other.',
       fr: 'Chaque voyage inoubliable commence par une étincelle. Dès le premier sourire et les premiers éclats de rire, Carlton et Sylvia ont su qu’ils avaient trouvé leur port d’attache.',
     },
-    image: '/images/story-engagement.jpg',
+    image: '/images/IMG_4709.JPG.jpeg',
   },
   {
     id: 'cruising',
@@ -182,7 +189,7 @@ export const STORY_MILESTONES: StoryMilestone[] = [
       en: 'Through seasons of ambition, family celebrations, and quiet Sunday afternoons, their love grew deeper—anchored in faith, mutual respect, and endless encouragement for one another.',
       fr: 'Au fil des saisons, des projets et des moments en famille, leur amour s’est affermi—ancré dans la foi, le respect mutuel et un soutien sans faille.',
     },
-    image: '/images/gallery-traditional.jpg',
+    image: '/images/IMG_4706.JPG.jpeg',
   },
   {
     id: 'proposal',
@@ -194,7 +201,7 @@ export const STORY_MILESTONES: StoryMilestone[] = [
       en: 'Surrounded by candlelight, blush roses, and heartfelt vows, Carlton asked the easiest question of his life—and Sylvia answered with a joyful, tear-filled "Yes!"',
       fr: 'Entourés de bougies, de roses poudrées et de promesses sincères, Carlton a posé la question d’une vie—et Sylvia a répondu par un joyeux « Oui ! ».',
     },
-    image: '/images/story-proposal.jpg',
+    image: '/images/IMG_4703.JPG.jpeg',
   },
   {
     id: 'destination',
@@ -206,19 +213,126 @@ export const STORY_MILESTONES: StoryMilestone[] = [
       en: 'Now the Nwenjoh and Mbunwe families invite you aboard Flight CV-1926 in Ngaoundéré to witness the solemnisation and dance the night away in Emerald Green, Beige & Blush Pink.',
       fr: 'Les familles Nwenjoh et Mbunwe vous invitent à bord du Vol CV-1926 à Ngaoundéré pour célébrer l’union sacrée et danser toute la nuit en Vert Émeraude, Beige et Rose Poudré.',
     },
-    image: '/images/gallery-rings.jpg',
+    image: '/images/IMG_4708.JPG.jpeg',
+  },
+];
+
+export const PROGRAM_COORDINATORS = {
+  names: 'Mr. Ngong Paul & Dr. Tamonkeng Roger',
+  label: {
+    en: 'Program Coordinators',
+    fr: 'Coordinateurs du Programme',
+  },
+};
+
+export const SOLEMNISATION_PROGRAM: ProgramItem[] = [
+  {
+    number: 1,
+    time: '2:30 – 2:35 PM',
+    title: { en: 'Presentation of the Program', fr: 'Présentation du Programme' },
+    officiant: 'Mr. Ngong Paul & Dr. Tamonkeng Roger',
+  },
+  {
+    number: 2,
+    time: '2:35 – 3:00 PM',
+    title: { en: 'Procession', fr: 'Procession' },
+  },
+  {
+    number: 3,
+    time: '3:00 PM',
+    title: { en: 'Receiving of the Bride', fr: 'Accueil de la Mariée' },
+    highlight: true,
+  },
+  {
+    number: 4,
+    time: '3:05 – 3:10 PM',
+    title: { en: 'Call to Worship', fr: 'Appel à l’Adoration' },
+    officiant: 'Rev. Kari Prophet',
+  },
+  {
+    number: 5,
+    time: '3:10 – 3:15 PM',
+    title: { en: 'Hymns', fr: 'Cantiques' },
+    officiant: 'Calvary Praise Team',
+  },
+  {
+    number: 6,
+    time: '3:15 – 3:27 PM',
+    title: { en: 'Praise and Worship', fr: 'Louange et Adoration' },
+    officiant: 'Douala Youth Praise Team',
+  },
+  {
+    number: 7,
+    time: '3:27 – 3:37 PM',
+    title: { en: 'Prayer Time', fr: 'Temps de Prière' },
+    officiant: 'Rev. NDIFON Ephraim',
+  },
+  {
+    number: 8,
+    time: '3:37 – 3:40 PM',
+    title: { en: 'Welcome Address', fr: 'Mot de Bienvenue' },
+    officiant: 'Rev. NDIFON Ephraim (The Host)',
+  },
+  {
+    number: 9,
+    time: '3:40 – 3:45 PM',
+    title: { en: 'Choir Ministration', fr: 'Prestation de la Chorale' },
+    officiant: 'Pentacost Choir of Calvary',
+  },
+  {
+    number: 10,
+    time: '3:45 – 3:48 PM',
+    title: { en: 'Introduction of the Preacher of the Day', fr: 'Présentation du Prédicateur du Jour' },
+    officiant: 'By Rev. NDIFON E.',
+  },
+  {
+    number: 11,
+    time: '3:48 – 4:18 PM',
+    title: { en: 'Wedding Message', fr: 'Message de Mariage' },
+    officiant: 'Rev. Dr. Ngoh Fabian',
+    highlight: true,
+  },
+  {
+    number: 12,
+    time: '4:18 – 4:25 PM',
+    title: { en: 'Church Offerings', fr: 'Offrandes' },
+    officiant: 'Calvary Praise Team',
+  },
+  {
+    number: 13,
+    time: '4:25 – 4:50 PM',
+    title: { en: 'Marriage Solemnization', fr: 'Célébration du Mariage' },
+    officiant: 'Rev. Tata Elvis Nfor',
+    highlight: true,
+  },
+  {
+    number: 14,
+    time: '4:50 – 4:53 PM',
+    title: { en: 'Announcements', fr: 'Annonces' },
+    officiant: 'Program Coordinators',
+  },
+  {
+    number: 15,
+    time: '4:53 – 4:55 PM',
+    title: { en: 'Benediction', fr: 'Bénédiction Finale' },
+    officiant: 'Preacher of the day',
+  },
+  {
+    number: 16,
+    time: '4:55 – 5:00 PM',
+    title: { en: 'Recession', fr: 'Sortie du Cortège' },
   },
 ];
 
 export const SCHEDULE_EVENTS: TimelineEvent[] = [
   {
     id: 'solemnisation',
-    time: '2:30 PM',
+    time: '2:30 – 5:00 PM',
     title: { en: 'Solemnisation of Holy Matrimony', fr: 'Cérémonie de Bénédiction Nuptiale' },
     subtitle: { en: 'Vows, Rings & Blessings', fr: 'Vœux, Alliances & Bénédictions' },
     description: {
-      en: 'Please arrive by 2:00 PM for smooth boarding and seating. Join us as Carlton and Sylvia exchange their sacred vows before family, friends, and God.',
-      fr: 'Merci d’arriver dès 14h00 pour un accueil serein. Rejoignez-nous lorsque Carlton et Sylvia échangeront leurs vœux sacrés.',
+      en: 'Please arrive by 2:00 PM for smooth boarding and seating. Coordinated by Mr. Ngong Paul & Dr. Tamonkeng Roger — see the full 16-part order of service below.',
+      fr: 'Merci d’arriver dès 14h00 pour un accueil serein. Coordonné par M. Ngong Paul & Dr. Tamonkeng Roger — voir le programme détaillé ci-dessous.',
     },
     location: 'Château Beka Hoséré (Oasis Hotel), Ngaoundéré',
     badge: { en: 'Official Time', fr: 'Horaire Officiel' },
@@ -226,7 +340,7 @@ export const SCHEDULE_EVENTS: TimelineEvent[] = [
   },
   {
     id: 'cocktail',
-    time: '4:30 PM',
+    time: '5:00 PM',
     title: { en: 'Love Class Lounge & Portraits', fr: 'Cocktail & Séance Photos' },
     subtitle: { en: 'Refreshments, Mingling & Family Photos', fr: 'Rafraîchissements & Photos de Famille' },
     description: {
@@ -263,40 +377,171 @@ export const SCHEDULE_EVENTS: TimelineEvent[] = [
   },
 ];
 
-// TODO: Replace placeholder photos with actual couple & event photos
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
-    id: 'g1',
-    src: '/images/hero-couple.jpg',
-    alt: 'Nfor Carlton and Nwenjoh Sylvia golden hour portrait',
+    id: 'img-4703',
+    src: '/images/IMG_4703.JPG.jpeg',
+    alt: 'Nfor Carlton and Nwenjoh Sylvia close portrait in black tuxedo and royal blue gown',
     category: 'engagement',
     caption: {
-      en: 'Golden Hour Elegance — Emerald & Blush Perfection',
-      fr: 'Élégance au Soleil Couchant — Émeraude & Rose Poudré',
-    },
-    aspect: 'wide',
-  },
-  {
-    id: 'g2',
-    src: '/images/gallery-traditional.jpg',
-    alt: 'Traditional Cameroonian royal attire portrait',
-    category: 'traditional',
-    caption: {
-      en: 'Rooted in Heritage — Traditional Grace & Royalty',
-      fr: 'Ancrés dans nos Racines — Grâce & Noblesse Traditionnelle',
+      en: 'Love Class Forever — Showing Off the Ring',
+      fr: 'Classe Amour pour Toujours — La Bague au Doigt',
     },
     aspect: 'tall',
   },
   {
-    id: 'g3',
-    src: '/images/story-engagement.jpg',
-    alt: 'Couple laughing on sunlit garden stroll',
+    id: 'img-4701',
+    src: '/images/IMG_4701.JPG.jpeg',
+    alt: 'Nfor Carlton and Nwenjoh Sylvia smiling in tuxedo and royal blue evening gown',
     category: 'engagement',
     caption: {
-      en: 'Joy in Every Step — Pre-Wedding Stroll',
-      fr: 'La Joie à Chaque Pas — Balade Pré-Mariage',
+      en: 'Timeless Elegance — Tuxedo & Royal Blue',
+      fr: 'Élégance Intemporelle — Smoking & Bleu Royal',
     },
-    aspect: 'square',
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4702',
+    src: '/images/IMG_4702.JPG.jpeg',
+    alt: 'Full-length portrait of Nfor Carlton and Nwenjoh Sylvia against warm draped beige backdrop',
+    category: 'engagement',
+    caption: {
+      en: 'Standing Tall Together — #CalVia2026',
+      fr: 'Fiers & Unis — #CalVia2026',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4706',
+    src: '/images/IMG_4706.JPG.jpeg',
+    alt: 'Nfor Carlton and Nwenjoh Sylvia in coordinated royal blue traditional Toghu and Ndop attire',
+    category: 'traditional',
+    caption: {
+      en: 'Rooted in Heritage — Royal Ndop Grace',
+      fr: 'Ancrés dans nos Racines — Grâce & Noblesse Ndop',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4704',
+    src: '/images/IMG_4704.JPG.jpeg',
+    alt: 'Groom seated with traditional staff beside bride in matching royal blue Ndop attire',
+    category: 'traditional',
+    caption: {
+      en: 'Royal Posture — Traditional Splendor',
+      fr: 'Allure Royale — Splendeur Traditionnelle',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4705',
+    src: '/images/IMG_4705.JPG.jpeg',
+    alt: 'Bride standing in front in royal blue Ndop outfit with groom standing proudly behind',
+    category: 'traditional',
+    caption: {
+      en: 'Queen & King — Strength & Grace',
+      fr: 'Reine & Roi — Force & Grâce',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4715',
+    src: '/images/IMG_4715.JPG.jpeg',
+    alt: 'Side by side full-length portrait of the couple in embroidered blue traditional outfits',
+    category: 'traditional',
+    caption: {
+      en: 'Side by Side in Culture & Love',
+      fr: 'Côte à Côte dans la Culture & l’Amour',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4707',
+    src: '/images/IMG_4707.JPG.jpeg',
+    alt: 'Nfor Carlton and Nwenjoh Sylvia in striking black and gold traditional wedding attire',
+    category: 'traditional',
+    caption: {
+      en: 'Golden Glow — Black & Gold Royalty',
+      fr: 'Éclat Doré — Royauté Noir & Or',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4708',
+    src: '/images/IMG_4708.JPG.jpeg',
+    alt: 'Bride seated in regal gold dress as groom stands proudly beside her',
+    category: 'traditional',
+    caption: {
+      en: 'Crown & Heart — Tradition Meets Elegance',
+      fr: 'Couronne & Cœur — Tradition & Élégance',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4709',
+    src: '/images/IMG_4709.JPG.jpeg',
+    alt: 'Couple embracing in white tees and denim smiling eye-to-eye',
+    category: 'engagement',
+    caption: {
+      en: 'Eyes Locked — Simple, Pure Joy',
+      fr: 'Regards Complices — Joie Pure',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4710',
+    src: '/images/IMG_4710.JPG.jpeg',
+    alt: 'Playful studio portrait of couple in white tops and blue jeans',
+    category: 'engagement',
+    caption: {
+      en: 'Best Friends First — Playful Moments',
+      fr: 'Meilleurs Amis d’Abord — Complicité',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4711',
+    src: '/images/IMG_4711.JPG.jpeg',
+    alt: 'Groom seated playfully with bride standing beside him in matching white and denim',
+    category: 'engagement',
+    caption: {
+      en: 'Joy in Every Frame',
+      fr: 'La Joie à Chaque Instant',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4712',
+    src: '/images/IMG_4712.JPG.jpeg',
+    alt: 'Couple holding hands smiling in crisp white shirts and denim jeans',
+    category: 'engagement',
+    caption: {
+      en: 'Hand in Hand Into Forever',
+      fr: 'Main dans la Main Vers l’Éternité',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4713',
+    src: '/images/IMG_4713.JPG.jpeg',
+    alt: 'Couple standing hand in hand gazing lovingly at one another',
+    category: 'engagement',
+    caption: {
+      en: 'Looking Ahead Together',
+      fr: 'Tournés Vers l’Avenir Ensemble',
+    },
+    aspect: 'tall',
+  },
+  {
+    id: 'img-4714',
+    src: '/images/IMG_4714.JPG.jpeg',
+    alt: 'Monochrome editorial black and white portrait of Nfor Carlton and Nwenjoh Sylvia',
+    category: 'engagement',
+    caption: {
+      en: 'Classic Monochrome — Forever Yours',
+      fr: 'Noir & Blanc Classique — Pour la Vie',
+    },
+    aspect: 'tall',
   },
   {
     id: 'g4',
@@ -308,17 +553,6 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
       fr: 'Deux Alliances, Un Voyage en Classe Amour',
     },
     aspect: 'square',
-  },
-  {
-    id: 'g5',
-    src: '/images/story-proposal.jpg',
-    alt: 'Champagne celebration toast surrounded by blush roses',
-    category: 'engagement',
-    caption: {
-      en: 'Cheers to Forever — #CalVia2026',
-      fr: 'À l’Éternité — #CalVia2026',
-    },
-    aspect: 'wide',
   },
   {
     id: 'g6',

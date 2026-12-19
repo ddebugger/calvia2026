@@ -15,6 +15,7 @@ import {
   type Lang,
 } from '../data/weddingData';
 import { downloadWeddingICS } from '../utils/calendar';
+import { SolemnisationProgram } from './SolemnisationProgram';
 
 interface ScheduleVenueSectionProps {
   lang: Lang;
@@ -120,6 +121,9 @@ export function ScheduleVenueSection({ lang }: ScheduleVenueSectionProps) {
             </motion.div>
           ))}
         </div>
+
+        {/* Official Solemnisation Order of Service */}
+        <SolemnisationProgram lang={lang} />
 
         {/* Venue Spotlight Card */}
         <motion.div

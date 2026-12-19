@@ -12,7 +12,7 @@ interface NavbarProps {
 const NAV_LINKS = [
   { href: '#home', label: { en: 'Home', fr: 'Accueil' } },
   { href: '#story', label: { en: 'Our Story', fr: 'Histoire' } },
-  { href: '#boarding-pass', label: { en: 'Boarding Pass', fr: 'Invitation' } },
+  // { href: '#boarding-pass', label: { en: 'Boarding Pass', fr: 'Invitation' } },
   { href: '#schedule', label: { en: 'Schedule', fr: 'Programme' } },
   { href: '#dress-code', label: { en: 'Colors', fr: 'Couleurs' } },
   { href: '#gallery', label: { en: 'Gallery', fr: 'Galerie' } },

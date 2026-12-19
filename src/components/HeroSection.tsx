@@ -5,7 +5,7 @@ import {
   Heart,
   MapPin,
   Plane,
-  Ticket,
+  // Ticket,
   Clock,
   ChevronDown,
 } from 'lucide-react';
@@ -69,7 +69,7 @@ export function HeroSection({ lang }: HeroSectionProps) {
         <img
           src={HERO_IMAGE}
           alt="Nfor Carlton & Nwenjoh Sylvia"
-          className="h-full w-full object-cover object-center scale-105"
+          className="h-full w-full object-cover object-[50%_20%] scale-105"
         />
         {/* Layered Emerald + Warm Espresso Atmospheric Gradient */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#043D2D]/82 via-[#043D2D]/60 to-[#043D2D]/92" />
@@ -231,13 +231,13 @@ export function HeroSection({ lang }: HeroSectionProps) {
             {lang === 'en' ? 'Confirm Attendance (RSVP)' : 'Confirmer Votre Présence'}
           </a>
 
-          <a
+          {/* <a
             href="#boarding-pass"
             className="inline-flex items-center gap-2 rounded-full border border-[#E2C278]/70 bg-[#065F46]/80 px-6 py-3.5 text-xs font-semibold tracking-widest text-[#FAF5EE] uppercase backdrop-blur-md transition hover:-translate-y-0.5 hover:bg-[#065F46]"
           >
             <Ticket className="h-4 w-4 text-[#E2C278]" />
             {lang === 'en' ? 'Get Boarding Pass' : 'Ma Carte d’Embarquement'}
-          </a>
+          </a> */}
 
           <button
             type="button"

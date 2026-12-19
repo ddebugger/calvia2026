@@ -3,7 +3,7 @@ import { WelcomeGate } from './components/WelcomeGate';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { LoveStorySection } from './components/LoveStorySection';
-import { BoardingPassStudio } from './components/BoardingPassStudio';
+// import { BoardingPassStudio } from './components/BoardingPassStudio';
 import { ScheduleVenueSection } from './components/ScheduleVenueSection';
 import { DressCodeSection } from './components/DressCodeSection';
 import { GallerySection } from './components/GallerySection';
@@ -63,11 +63,11 @@ export default function App() {
       <main>
         <HeroSection lang={lang} />
         <LoveStorySection lang={lang} />
-        <BoardingPassStudio
+        {/* <BoardingPassStudio
           key={guestName}
           initialGuestName={guestName}
           lang={lang}
-        />
+        /> */}
         <ScheduleVenueSection lang={lang} />
         <DressCodeSection lang={lang} />
         <GallerySection lang={lang} />

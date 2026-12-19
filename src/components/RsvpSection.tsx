@@ -7,7 +7,7 @@ import {
   Plane,
   Send,
   MessageCircle,
-  Ticket,
+  // Ticket,
 } from 'lucide-react';
 import { WEDDING_INFO, type Lang } from '../data/weddingData';
 import { fireWeddingConfetti } from '../utils/confetti';
@@ -211,13 +211,13 @@ export function RsvpSection({
                     : 'Envoyer sur WhatsApp'}
                 </a>
 
-                <a
+                {/* <a
                   href="#boarding-pass"
                   className="inline-flex items-center gap-2 rounded-full border border-[#C8A152] bg-[#FAF5EE] px-6 py-3.5 text-xs font-bold tracking-widest text-[#043D2D] uppercase transition hover:bg-[#F3E7D7]"
                 >
                   <Ticket className="h-4 w-4 text-[#065F46]" />
                   {lang === 'en' ? 'Get My Boarding Pass' : 'Ma Carte d’Embarquement'}
-                </a>
+                </a> */}
 
                 <button
                   type="button"

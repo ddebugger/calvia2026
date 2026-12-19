@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Camera, X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react';
+import { Camera, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { GALLERY_PHOTOS, type GalleryPhoto, type Lang } from '../data/weddingData';
+import { AllMomentsSlideshow } from './AllMomentsSlideshow';
 
 interface GallerySectionProps {
   lang: Lang;
@@ -97,41 +98,14 @@ export function GallerySection({ lang }: GallerySectionProps) {
           })}
         </div>
 
-        {/* Photo Grid */}
-        <motion.div layout className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          <AnimatePresence mode="popLayout">
-            {visiblePhotos.map((photo, idx) => (
-              <motion.button
-                layout
-                key={photo.id}
-                type="button"
-                initial={{ opacity: 0, scale: 0.94 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.94 }}
-                transition={{ duration: 0.45 }}
-                onClick={() => setActiveIndex(idx)}
-                className="group relative cursor-pointer overflow-hidden rounded-[1.75rem] border-2 border-[#E6D2B8] bg-white p-2 text-left shadow-md transition hover:-translate-y-1 hover:border-[#F4B8C1] hover:shadow-xl"
-              >
-                <div className="relative aspect-[4/3] overflow-hidden rounded-[1.25rem] bg-[#F3E7D7]">
-                  <img
-                    src={photo.src}
-                    alt={photo.alt}
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-108"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#043D2D]/80 via-transparent to-transparent opacity-0 transition duration-300 group-hover:opacity-100" />
-                  <div className="absolute top-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#FAF5EE]/90 text-[#065F46] opacity-0 shadow-md transition duration-300 group-hover:opacity-100">
-                    <ZoomIn className="h-4 w-4" />
-                  </div>
-                  <div className="absolute right-4 bottom-3 left-4 translate-y-2 opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-                    <p className="font-serif text-lg font-semibold text-[#FAF5EE]">
-                      {photo.caption[lang]}
-                    </p>
-                  </div>
-                </div>
-              </motion.button>
-            ))}
-          </AnimatePresence>
-        </motion.div>
+        {/* Animated Slideshow for All Gallery Tabs */}
+        <AllMomentsSlideshow
+          key={filter}
+          photos={visiblePhotos}
+          lang={lang}
+          pausedByLightbox={activeIndex !== null}
+          onOpenLightbox={(idx) => setActiveIndex(idx)}
+        />
       </div>
 
       {/* Fullscreen Lightbox Modal */}

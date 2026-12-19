@@ -64,11 +64,11 @@ export function LoveStorySection({ lang }: LoveStorySectionProps) {
                 {/* Photo Card */}
                 <div className={`${isEven ? 'md:order-1' : 'md:order-2'}`}>
                   <div className="group relative overflow-hidden rounded-[2rem] border-2 border-[#E6D2B8] bg-white p-2.5 shadow-xl shadow-[#043D2D]/8">
-                    <div className="relative aspect-[4/3] overflow-hidden rounded-[1.45rem] bg-[#F3E7D7]">
+                    <div className="relative aspect-[4/5] overflow-hidden rounded-[1.45rem] bg-[#F3E7D7]">
                       <img
                         src={item.image}
                         alt={item.title[lang]}
-                        className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                        className="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105"
                       />
                       <div className="absolute top-3 left-3 rounded-full border border-[#E2C278]/60 bg-[#043D2D]/85 px-3.5 py-1 text-[11px] font-bold tracking-widest text-[#FAF5EE] uppercase backdrop-blur-sm">
                         {item.year}
